@@ -6,4 +6,4 @@
 ![rank](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/Unicatsolana/one-image-a-cat-working-the-night-shift-at-a-025e94c5/rank.svg)
 ![reward](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/Unicatsolana/one-image-a-cat-working-the-night-shift-at-a-025e94c5/reward.svg)
 
-Bounty: https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5
+[View this bounty on make.fun](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
